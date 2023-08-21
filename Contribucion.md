@@ -14,7 +14,7 @@ Se encarga de implementar ideas de mejoras  para la versión final del proyecto.
 * Encima de la lista de archivos, haz click en Código.
 * Copia la dirección URL del repositorio.
 * Para clonar el repositorio con HTTPS, en "HTTPS", haz clic en copiar.
-* Da click en clonar este repositorio https://github.com/kevinlopez0993/SistemaVentas
+* Da click en clonar este repositorio https://github.com/kevinlopez0993/Actividad_2
 ### En NetBeans
 * Diríjase la pestaña de Team.
 * Seleccione la opción Git.
